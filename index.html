@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Don't Sit There!: a puzzle game about a very difficult family</title>
+<meta name="description" content="Find a chair for everyone without starting a food fight. Coming soon to Android.">
+<meta name="theme-color" content="#3a140a">
+<meta property="og:title" content="Don't Sit There!: a puzzle game about a very difficult family">
+<meta property="og:description" content="Find a chair for everyone without starting a food fight. Coming soon to Android.">
+<meta property="og:image" content="img/share.jpg">
+<link rel="icon" href="img/icon.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="bar"><div class="wrap"><a class="name" href="index.html">Don't Sit There!</a><nav aria-label="Main"><a href="how-to-play.html">How to play</a><a href="support.html">Help</a><a href="privacy.html">Privacy</a></nav></div></header>
+<main>
+<div class="room"><div class="top"><h1 style="margin:0"><img class="logo" src="img/logo.webp" width="489" height="234" alt="Don't Sit There!"></h1><p>Dinner is ready. Everyone's here. Nobody gets on.</p></div>
+<div class="stage"><div class="wrap"><p id="say" role="status">Pick a guest, then pick a chair.</p>
+<div class="chairs"><button type="button" class="seat" aria-label="Chair 1, empty"><img class="ch" src="img/chair.webp" width="135" height="310" alt=""><img class="who" alt="" hidden></button><button type="button" class="seat" aria-label="Chair 2, empty"><img class="ch" src="img/chair.webp" width="135" height="310" alt=""><img class="who" alt="" hidden></button><button type="button" class="seat" aria-label="Chair 3, empty"><img class="ch" src="img/chair.webp" width="135" height="310" alt=""><img class="who" alt="" hidden></button><button type="button" class="seat" aria-label="Chair 4, empty"><img class="ch" src="img/chair.webp" width="135" height="310" alt=""><img class="who" alt="" hidden></button></div>
+<div class="guests"><button type="button" class="guest" data-g="gran" aria-pressed="false"><img src="img/gran_face.webp" width="120" height="120" alt=""><span><b>Gran</b>Not next to Mr Grump.</span></button><button type="button" class="guest" data-g="boss" aria-pressed="false"><img src="img/boss_face.webp" width="120" height="120" alt=""><span><b>Mr Grump</b>Anywhere quiet.</span></button><button type="button" class="guest" data-g="cat" aria-pressed="false"><img src="img/cat_face.webp" width="120" height="120" alt=""><span><b>The cat</b>Next to Gran, please.</span></button><button type="button" class="guest" data-g="dog" aria-pressed="false"><img src="img/dog_face.webp" width="120" height="120" alt=""><span><b>The dog</b>Not next to the cat.</span></button></div>
+<button type="button" class="btn" id="again" hidden>Seat them again</button></div></div></div>
+<section class="block"><div class="wrap"><h2>Three places, 45 levels</h2><p>The family gets bigger and the rules get fussier. There's no timer, so take as long as you like.</p>
+<ul class="three"><li><img src="img/s_dinner.webp" width="720" height="708" alt="A family round a big table by the fire" loading="lazy"><b>Family Dinner</b>Mind the sprouts. Nobody wants to sit by them.</li><li><img src="img/s_wedding.webp" width="720" height="708" alt="Guests arguing at a garden wedding" loading="lazy"><b>Garden Wedding</b>Keep Lily next to Tom. It's their big day.</li><li><img src="img/s_plane.webp" width="720" height="708" alt="Guests in rows of aeroplane seats" loading="lazy"><b>Aeroplane</b>Window or aisle? They all have a view on it.</li></ul></div></section>
+<section class="block family"><div class="wrap"><h2>Meet the family</h2><p>They love each other really. Just not at the table.</p>
+<ul class="line"><li><img src="img/c_gran.webp" width="220" height="507" alt="" loading="lazy">Gran</li><li><img src="img/c_pop.webp" width="220" height="439" alt="" loading="lazy">Grandad</li><li><img src="img/c_ray.webp" width="260" height="471" alt="" loading="lazy">Uncle Ray</li><li><img src="img/c_bee.webp" width="298" height="490" alt="" loading="lazy">Aunt Bee</li><li><img src="img/c_zoe.webp" width="220" height="465" alt="" loading="lazy">Zoe</li><li><img src="img/c_max.webp" width="220" height="421" alt="" loading="lazy">Max</li><li><img src="img/c_mia.webp" width="268" height="420" alt="" loading="lazy">Mia</li><li><img src="img/c_boss.webp" width="260" height="440" alt="" loading="lazy">Mr Grump</li><li><img src="img/c_lily.webp" width="220" height="480" alt="" loading="lazy">Lily</li><li><img src="img/c_tom.webp" width="220" height="466" alt="" loading="lazy">Tom</li><li class=s><img src="img/c_bub.webp" width="189" height="359" alt="" loading="lazy">Baby Bub</li><li class=s><img src="img/c_dog.webp" width="223" height="327" alt="" loading="lazy">The dog</li><li class=s><img src="img/c_cat.webp" width="211" height="352" alt="" loading="lazy">The cat</li></ul></div></section>
+<section class="soon"><div class="wrap"><h2>Coming soon to Android</h2><p>Don't Sit There! is being tested right now.</p><a class="btn" href="how-to-play.html">How to play</a></div></section>
+</main>
+<footer><div class="wrap"><span>Made by EliteDriver Academy</span><nav aria-label="Footer"><a href="how-to-play.html">How to play</a><a href="support.html">Help</a><a href="privacy.html">Privacy policy</a><a href="mailto:dontsitthere@outlook.com">dontsitthere@outlook.com</a></nav></div></footer>
+<script src="table.js"></script>
+</body>
+</html>
